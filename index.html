@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Lista de Tarefas </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>✨ Lista de Tarefas ✨</h1>
+
+  <div class="task-container">
+    <div class="task-input">
+      <input type="text" id="taskText" placeholder="Digite sua tarefa...">
+      <input type="time" id="taskTime">
+      <button id="addTaskBtn">Adicionar Tarefa</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+
+  <div class="pomodoro">
+    <h2>Timer Pomodoro 🍓</h2>
+    <div class="timer" id="timerDisplay">25:00</div>
+    <button id="startPomodoro">Iniciar</button>
+    <button id="resetPomodoro">Resetar</button>
+    <p class="small">(25 minutos de foco... ou quase isso)</p>
+  </div>
+
+  <audio id="finishSound" src="https://cdn.pixabay.com/audio/2022/03/15/audio_598d6dd9b2.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
